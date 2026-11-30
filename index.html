@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
+<meta name="google-adsense-account" content="ca-pub-5181828070501280" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
@@ -147,6 +148,20 @@ h2.screen-title{text-align:center;font-size:clamp(25px,5.6vw,38px);font-weight:8
 .big-btn:active{transform:translateY(4px);box-shadow:none;}
 footer{text-align:center;color:#8b99b5;font-weight:700;margin-top:34px;font-size:14px;padding:0 12px;}
 @media (prefers-reduced-motion: reduce){*{animation-duration:.01ms !important;transition-duration:.01ms !important;}}
+/* ---------- science videos ---------- */
+.science{margin-top:34px;background:var(--card);border-radius:30px;box-shadow:var(--shadow);padding:22px 16px 26px;}
+.science h2{text-align:center;font-size:clamp(24px,5.4vw,36px);font-weight:800;margin:0 0 6px;line-height:1.2;}
+.science .sub{text-align:center;font-weight:700;color:#5a6a8a;margin:0 0 18px;font-size:17px;}
+.science-grid{display:grid;gap:22px;grid-template-columns:1fr;justify-items:center;}
+@media(min-width:640px){.science-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}}
+.science-card{width:100%;max-width:340px;text-align:center;}
+.science-frame{position:relative;width:100%;aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:#000;box-shadow:var(--shadow);}
+.science-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+.science-card h3{margin:12px 0 0;font-size:20px;font-weight:800;line-height:1.25;}
+.science-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px;}
+.science-btn{display:inline-block;min-height:56px;padding:12px 26px;border-radius:999px;font-weight:800;font-size:19px;text-decoration:none;color:#fff;background:var(--coral);box-shadow:0 5px 0 rgba(38,50,74,.25);}
+.science-btn:active{transform:translateY(4px);box-shadow:none;}
+.science-btn.blue{background:var(--sky);color:var(--ink);}
 </style>
 </head>
 <body>
@@ -157,6 +172,23 @@ footer{text-align:center;color:#8b99b5;font-weight:700;margin-top:34px;font-size
     <div class="stars-pill" id="starsPill"></div>
   </header>
   <main id="app"></main>
+  <section class="science" dir="rtl" lang="ar">
+    <h2>🎬 فيديوهات علوم احموزه وسوسا</h2>
+    <p class="sub">تجارب وأسرار علمية بسيطة وممتعة للأطفال 🔬✨</p>
+    <div class="science-grid">
+      <div class="science-card">
+        <div class="science-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/vNl5ij1pa7E" title="ليه السماء زرقا؟ 🔵 | علوم للأطفال" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <h3>ليه السماء زرقا؟ 🔵 | علوم للأطفال</h3>
+      </div>
+      <!-- أضف حلقات جديدة هنا بنفس شكل science-card -->
+    </div>
+    <div class="science-btns">
+      <a class="science-btn" href="https://www.youtube.com/@AhmozaWFawakeh" target="_blank" rel="noopener">اشترك في القناة 🔔</a>
+      <a class="science-btn blue" href="https://www.youtube.com/playlist?list=PLJurRnSj__ak" target="_blank" rel="noopener">كل الفيديوهات 🎬</a>
+    </div>
+  </section>
   <footer>Discover KG1 · Central Administration for Curriculum Development · 2025–2026</footer>
 </div>
 
